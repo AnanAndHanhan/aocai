@@ -1,9 +1,9 @@
 {
   "source_page": "https://macaujc.com/",
-  "source": "https://history.macaumarksix.com/history/macaujc2/expect/2026332",
-  "fetched_at": "2026-11-28T22:02:46+08:00",
-  "source_file": "数据/来源/2026-46d3e6a35219.json",
-  "source_sha256": "46d3e6a35219bef414fb265b7c7e8390d10e032c12f68b3bf5aff910432d81f5",
+  "source": "https://history.macaumarksix.com/history/macaujc2/expect/2026333",
+  "fetched_at": "2026-11-29T21:57:50+08:00",
+  "source_file": "数据/来源/2026-3a4f77084148.json",
+  "source_sha256": "3a4f77084148fbdfaa0ad26762f8a9274d0a9107b24b2ecb06462ef21e3c05f8",
   "records": [
     {
       "year": 2026,
@@ -6916,6 +6916,42 @@
       "first_number": 22,
       "first_zodiac": "鸡",
       "special_zodiac": "马"
+    },
+    {
+      "year": 2026,
+      "period": 333,
+      "lottery": "新澳门六合彩",
+      "draw_time": "2026-11-29T21:32:32+08:00",
+      "numbers": [
+        8,
+        15,
+        19,
+        33,
+        37,
+        6,
+        43
+      ],
+      "zodiacs": [
+        "猪",
+        "龙",
+        "鼠",
+        "狗",
+        "马",
+        "牛",
+        "鼠"
+      ],
+      "regular_numbers": [
+        8,
+        15,
+        19,
+        33,
+        37,
+        6
+      ],
+      "special_number": 43,
+      "first_number": 8,
+      "first_zodiac": "猪",
+      "special_zodiac": "鼠"
     }
   ],
   "inherited_source_files": [
@@ -6926,6 +6962,7 @@
     "数据/来源/2026-4ecb9c1714b4.json",
     "数据/来源/2026-f33566acebcb.json",
     "数据/来源/2026-36069ec23d70.json",
-    "数据/来源/2026-2154f45aa642.json"
+    "数据/来源/2026-2154f45aa642.json",
+    "数据/来源/2026-46d3e6a35219.json"
   ]
 }
