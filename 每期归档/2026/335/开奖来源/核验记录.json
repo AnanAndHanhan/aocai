@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-12-01T22:03:49+08:00",
+  "expect": "2026335",
+  "lottery": "新澳门六合彩",
+  "accepted_source": "https://history.macaumarksix.com/history/macaujc2/expect/2026335",
+  "single_raw_path": "数据/来源/2026-ad0185edaed4.json",
+  "single_sha256": "ad0185edaed43a74954970e931ab39ae6eb505b86ae8e78075795533bae53fc5",
+  "single_saved_at": "2026-12-01T22:02:31+08:00",
+  "live_source": "https://macaumarksix.com/api/macaujc2.com",
+  "live_raw_path": "开奖来源/实时新澳门六合彩.json",
+  "live_sha256": "9e8a2c77762faa19bbea656527a932a7870093bd4bc14c58fbd0e549ed75ddb2",
+  "live_saved_at": "2026-12-01T22:02:31+08:00",
+  "rejected_annual_source": {
+    "url": "https://history.macaumarksix.com/history/macaujc2/y/2026",
+    "raw_path": "开奖来源/年度2026-拒绝原件.json",
+    "sha256": "a8bb03e76d2deda571b878ef125fc1e29323404a60f7539d6c2368a0a92c5212",
+    "saved_at": "2026-12-01T22:02:31+08:00",
+    "rows": 365,
+    "years": {
+      "2026": 335,
+      "2025": 30
+    },
+    "accepted": false,
+    "reason": "彩种或年份/期号不符，混年整批拒绝。"
+  },
+  "rows_equal": true,
+  "source_verify": false,
+  "old_records_identical": 194,
+  "checks": "同一服务的实时与单期历史完整行一致。已核彩种8、2026335、日期、实际开奖时刻、七码原序、唯一性、生肖及波色。首12羊红，特22鸡绿。"
+}
