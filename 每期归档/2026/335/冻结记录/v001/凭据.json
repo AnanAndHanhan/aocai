@@ -1,0 +1,10 @@
+{
+  "version": "v001",
+  "snapshot_created_at": "2026-12-01T17:21:57+08:00",
+  "historical_formed_at": "2026-12-01T17:21:39+08:00",
+  "analysis_sha256": "7501d79f3779d03ff53f3368006a474792359df13c8acd31ad88f6abd92ebb66",
+  "prediction_sha256": "3f6da8c7af8f13fde86231db78fef808e874be8a112220d0d6f96411e11f4fd5",
+  "known_draw_time": null,
+  "pre_draw_proven": false,
+  "note": "若要认证开奖前版本，须有开奖前远程提交及原始时间记录独立核验；不可倒填"
+}
