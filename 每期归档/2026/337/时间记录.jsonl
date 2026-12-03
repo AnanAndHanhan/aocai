@@ -1,0 +1,5 @@
+{"event": "period_created", "at": "2026-12-03T16:16:45+08:00"}
+{"event": "chat_images_verified", "at": "2026-12-03T16:16:45+08:00", "visible_count": 6, "original_files_count": 0, "message_received_at": null}
+{"event": "material_issue_conflict_recorded", "at": "2026-12-03T16:16:45+08:00", "material": "澳门传真", "printed_issue": 336, "proposed_set_period": 337, "included_in_ranking": false}
+{"event": "analysis_formed", "at": "2026-12-03T16:20:48+08:00", "version": "v001", "eligible_materials_count": 5}
+{"event": "version_frozen", "at": "2026-12-03T16:21:05+08:00", "version": "v001"}
