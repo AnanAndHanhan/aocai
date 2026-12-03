@@ -29,5 +29,25 @@
       "specific_number_targeted": false,
       "note": "会话可辨六图，原件0/6。仅五图计权。传真标题与解肖栏标336，回放亦为已核实336，归属待核且权重为零。实际开奖与推送先后待独立核验。"
     }
-  ]
+  ],
+  "result_recorded_at": "2026-12-03T22:04:02+08:00",
+  "evaluation_recorded_at": "2026-12-03T22:07:26+08:00",
+  "result_special_zodiac": "蛇",
+  "result_special_number": 2,
+  "evaluation": {
+    "version": "v001",
+    "main_zodiac_covered": true,
+    "main_rank": 5,
+    "defense_zodiac_covered": false,
+    "defense_rank": null,
+    "actual_position": "主六肖第5位",
+    "specific_special_number_explicitly_listed": false,
+    "specific_special_number_prioritized": false,
+    "specific_special_number_targeted": false,
+    "specific_special_number_listing_scope": "原五图仅明确列三八38蛇。02是第336期回放特码，原未列为第337期有效候选。传真标336归属待核，原权重零。",
+    "pre_draw_version_proven": true,
+    "pre_draw_verification_file": "开奖前版本核验.json",
+    "certified_pre_draw_performance_included": false,
+    "reason": "GitHub服务端确认早于开奖。原版为五图暂定，传真归属待核及原件0/6，按完整最终版口径单列。"
+  }
 }

@@ -3,3 +3,7 @@
 {"event": "material_issue_conflict_recorded", "at": "2026-12-03T16:16:45+08:00", "material": "澳门传真", "printed_issue": 336, "proposed_set_period": 337, "included_in_ranking": false}
 {"event": "analysis_formed", "at": "2026-12-03T16:20:48+08:00", "version": "v001", "eligible_materials_count": 5}
 {"event": "version_frozen", "at": "2026-12-03T16:21:05+08:00", "version": "v001"}
+{"event": "annual_history_rejected", "at": "2026-12-03T22:04:02+08:00", "rows": 365, "other_year": 2025, "other_year_rows": 28}
+{"event": "draw_cross_checked", "at": "2026-12-03T22:04:02+08:00", "period": 337, "first": "48羊", "special": "02蛇", "source_verify": false}
+{"event": "archive_push_timestamp_verified", "at": "2026-12-03T22:04:02+08:00", "pushed_at": "2026-12-03T16:21:37+08:00", "pre_draw_proven": true, "version_status": "provisional"}
+{"event": "semantic_review_completed", "at": "2026-12-03T22:07:26+08:00", "audit_rows": 54, "original_files_count": 0, "pixel_review_pending": true, "fax_issue_still_unresolved": true}
