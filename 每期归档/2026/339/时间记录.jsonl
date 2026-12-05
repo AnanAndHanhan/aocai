@@ -2,3 +2,7 @@
 {"event": "chat_images_verified", "at": "2026-12-05T17:05:10+08:00", "visible_count": 6, "original_files_count": 0, "message_received_at": null}
 {"event": "analysis_formed", "at": "2026-12-05T17:08:58+08:00", "version": "v001", "evidence_rows": 44}
 {"event": "version_frozen", "at": "2026-12-05T17:09:09+08:00", "version": "v001"}
+{"event": "annual_history_rejected", "at": "2026-12-05T21:58:39+08:00", "rows": 365, "other_year": 2025, "other_year_rows": 26}
+{"event": "draw_cross_checked", "at": "2026-12-05T21:58:39+08:00", "period": 339, "first": "16兔", "special": "14蛇", "source_verify": false}
+{"event": "archive_push_timestamp_verified", "at": "2026-12-05T21:58:39+08:00", "pushed_at": "2026-12-05T17:10:41+08:00", "pre_draw_proven": true, "version_status": "provisional"}
+{"event": "semantic_review_completed", "at": "2026-12-05T22:02:12+08:00", "audit_rows": 56, "original_files_count": 0, "pixel_review_pending": true}

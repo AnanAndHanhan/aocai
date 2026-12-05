@@ -29,5 +29,25 @@
       "specific_number_targeted": false,
       "note": "会话六图可辨，原件0/6。四二输四一片蓝的断句待核。推送与实际开奖先后待独立核验。"
     }
-  ]
+  ],
+  "result_recorded_at": "2026-12-05T21:58:39+08:00",
+  "evaluation_recorded_at": "2026-12-05T22:02:12+08:00",
+  "result_special_zodiac": "蛇",
+  "result_special_number": 14,
+  "evaluation": {
+    "version": "v001",
+    "main_zodiac_covered": true,
+    "main_rank": 2,
+    "defense_zodiac_covered": false,
+    "defense_rank": null,
+    "actual_position": "主六肖第2位",
+    "specific_special_number_explicitly_listed": true,
+    "specific_special_number_prioritized": false,
+    "specific_special_number_targeted": false,
+    "specific_special_number_listing_scope": "原跑马「静」指定总14直接列出14蛇，并在集中交叉中比较14、26、38、02。原版未单列优先指定或锁定一个特码。",
+    "pre_draw_version_proven": true,
+    "pre_draw_verification_file": "开奖前版本核验.json",
+    "certified_pre_draw_performance_included": false,
+    "reason": "GitHub服务端证实早于开奖。六图暂定版原件0/6，按完整最终版口径单列。"
+  }
 }
