@@ -1,0 +1,33 @@
+{
+  "year": 2026,
+  "period": 340,
+  "versions": [
+    {
+      "version": "v001",
+      "status": "provisional",
+      "formed_at": "2026-12-06T11:25:03+08:00",
+      "analysis_file": "分析-v001.md",
+      "summary_file": "总结-v001.md",
+      "main": [
+        "马",
+        "龙",
+        "蛇",
+        "羊",
+        "鼠",
+        "牛"
+      ],
+      "defense": [
+        "狗",
+        "鸡",
+        "猴"
+      ],
+      "evidence_file": "证据表.csv",
+      "rule_commit": "7a689c913061859b75bf9650fd98f2b5818d6918",
+      "before_result_received_in_chat": true,
+      "before_actual_draw_verified": null,
+      "frozen": true,
+      "specific_number_targeted": false,
+      "note": "六图可辨，原件0/6。第339期挂牌回放误印首14，按核验首16兔。第340期实际开奖与推送先后待独立核验。"
+    }
+  ]
+}
