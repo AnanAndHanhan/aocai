@@ -29,5 +29,25 @@
       "specific_number_targeted": false,
       "note": "会话六图可辨，原件0/6。传真三间子、不九笑及四七句读仍待复核。实际开奖与本版推送先后待独立核验。"
     }
-  ]
+  ],
+  "result_recorded_at": "2026-12-07T21:58:06+08:00",
+  "evaluation_recorded_at": "2026-12-07T22:01:05+08:00",
+  "result_special_zodiac": "兔",
+  "result_special_number": 4,
+  "evaluation": {
+    "version": "v001",
+    "main_zodiac_covered": false,
+    "main_rank": null,
+    "defense_zodiac_covered": false,
+    "defense_rank": null,
+    "actual_position": "九肖外，其余三肖第3位",
+    "specific_special_number_explicitly_listed": true,
+    "specific_special_number_prioritized": false,
+    "specific_special_number_targeted": false,
+    "specific_special_number_listing_scope": "传真四七不合分两边原优先分读，E033明列04兔蓝玉帝及兔位。原主防未覆盖兔，未优先指定04为全期特码或锁定单一特码。",
+    "pre_draw_version_proven": true,
+    "pre_draw_verification_file": "开奖前版本核验.json",
+    "certified_pre_draw_performance_included": false,
+    "reason": "GitHub服务端证实早于开奖。六图暂定版原件0/6，按完整最终版口径单列。"
+  }
 }
