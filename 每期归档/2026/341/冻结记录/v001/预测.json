@@ -1,0 +1,27 @@
+{
+  "version": "v001",
+  "status": "provisional",
+  "formed_at": "2026-12-07T11:08:34+08:00",
+  "analysis_file": "分析-v001.md",
+  "summary_file": "总结-v001.md",
+  "main": [
+    "牛",
+    "虎",
+    "蛇",
+    "羊",
+    "龙",
+    "狗"
+  ],
+  "defense": [
+    "猪",
+    "鼠",
+    "马"
+  ],
+  "evidence_file": "证据表.csv",
+  "rule_commit": "6891ba93c2f74b8ef8fbafc4ec5cc07ffc5b484f",
+  "before_result_received_in_chat": true,
+  "before_actual_draw_verified": null,
+  "frozen": true,
+  "specific_number_targeted": false,
+  "note": "会话六图可辨，原件0/6。传真三间子、不九笑及四七句读仍待复核。实际开奖与本版推送先后待独立核验。"
+}
