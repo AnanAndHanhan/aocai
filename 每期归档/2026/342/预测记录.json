@@ -1,0 +1,33 @@
+{
+  "year": 2026,
+  "period": 342,
+  "versions": [
+    {
+      "version": "v001",
+      "status": "provisional",
+      "formed_at": "2026-12-08T12:23:42+08:00",
+      "analysis_file": "分析-v001.md",
+      "summary_file": "总结-v001.md",
+      "main": [
+        "蛇",
+        "牛",
+        "猴",
+        "鼠",
+        "狗",
+        "鸡"
+      ],
+      "defense": [
+        "虎",
+        "马",
+        "羊"
+      ],
+      "evidence_file": "证据表.csv",
+      "rule_commit": "ee782eb559f5ab8f5743f67624a8639e71d59ead",
+      "before_result_received_in_chat": true,
+      "before_actual_draw_verified": null,
+      "frozen": true,
+      "specific_number_targeted": false,
+      "note": "会话六图可辨，原件0/6。跑马左石形近9及传真数字分读仍待复核。实际开奖与本版推送先后待独立核验。"
+    }
+  ]
+}
