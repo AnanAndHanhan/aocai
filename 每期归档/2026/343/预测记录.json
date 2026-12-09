@@ -29,5 +29,25 @@
       "specific_number_targeted": false,
       "note": "会话六图可辨，原件0/6。挂牌戎字、跑马下泉与传真双数合单原义仍待复核。实际开奖与本版推送先后待独立核验。"
     }
-  ]
+  ],
+  "result_recorded_at": "2026-12-09T21:57:04+08:00",
+  "evaluation_recorded_at": "2026-12-09T21:59:39+08:00",
+  "result_special_zodiac": "马",
+  "result_special_number": 1,
+  "evaluation": {
+    "version": "v001",
+    "main_zodiac_covered": true,
+    "main_rank": 2,
+    "defense_zodiac_covered": false,
+    "defense_rank": null,
+    "actual_position": "主六肖第2位",
+    "specific_special_number_explicitly_listed": false,
+    "specific_special_number_prioritized": false,
+    "specific_special_number_targeted": false,
+    "specific_special_number_listing_scope": "传真牛头马面与码头马前明马，跑狗杆总7给马位，其实号07属于鼠。原马13元帅只为角色条件，未列01太子，未锁单号。",
+    "pre_draw_version_proven": true,
+    "pre_draw_verification_file": "开奖前版本核验.json",
+    "certified_pre_draw_performance_included": false,
+    "reason": "GitHub服务端证实早于开奖。六图暂定版原件0/6，按完整最终版口径单列。"
+  }
 }
