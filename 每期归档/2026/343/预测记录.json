@@ -1,0 +1,33 @@
+{
+  "year": 2026,
+  "period": 343,
+  "versions": [
+    {
+      "version": "v001",
+      "status": "provisional",
+      "formed_at": "2026-12-09T16:31:39+08:00",
+      "analysis_file": "分析-v001.md",
+      "summary_file": "总结-v001.md",
+      "main": [
+        "牛",
+        "马",
+        "狗",
+        "鼠",
+        "猴",
+        "羊"
+      ],
+      "defense": [
+        "龙",
+        "鸡",
+        "兔"
+      ],
+      "evidence_file": "证据表.csv",
+      "rule_commit": "0552314b99fac2d517f44fb38da2a9f57a36e844",
+      "before_result_received_in_chat": true,
+      "before_actual_draw_verified": null,
+      "frozen": true,
+      "specific_number_targeted": false,
+      "note": "会话六图可辨，原件0/6。挂牌戎字、跑马下泉与传真双数合单原义仍待复核。实际开奖与本版推送先后待独立核验。"
+    }
+  ]
+}
