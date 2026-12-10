@@ -1,0 +1,27 @@
+{
+  "version": "v001",
+  "status": "provisional",
+  "formed_at": "2026-12-10T11:06:54+08:00",
+  "analysis_file": "分析-v001.md",
+  "summary_file": "总结-v001.md",
+  "main": [
+    "牛",
+    "蛇",
+    "狗",
+    "猴",
+    "猪",
+    "虎"
+  ],
+  "defense": [
+    "马",
+    "龙",
+    "鼠"
+  ],
+  "evidence_file": "证据表.csv",
+  "rule_commit": "7899abe7974dbea3db236c4f73c978b0b0af45af",
+  "before_result_received_in_chat": true,
+  "before_actual_draw_verified": null,
+  "frozen": true,
+  "specific_number_targeted": false,
+  "note": "会话六图可辨，原件0/6。跑狗疑2与疑7及跑马诗首句仍待复核。实际开奖与本版推送先后待独立核验。"
+}
