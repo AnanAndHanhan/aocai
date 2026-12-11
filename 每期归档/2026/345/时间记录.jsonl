@@ -1,0 +1,5 @@
+{"event": "period_created", "at": "2026-12-11T12:33:22+08:00"}
+{"event": "materials_checked", "at": "2026-12-11T12:33:52+08:00", "visible_materials": 6, "original_files_count": 0}
+{"event": "previous_replay_cross_checked", "at": "2026-12-11T12:33:52+08:00", "visible_materials": 6, "original_files_count": 0}
+{"event": "analysis_formed", "at": "2026-12-11T12:37:55+08:00", "version": "v001", "evidence_rows": 54}
+{"event": "version_frozen", "at": "2026-12-11T12:37:55+08:00", "version": "v001", "pre_draw_proven": false}
