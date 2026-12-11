@@ -29,5 +29,25 @@
       "specific_number_targeted": false,
       "note": "会话六图可辨，原件0/6。跑狗疑物、跑马题语与石面折形、管家婆「鞘」仍待核。实际开奖与本版推送先后待独立核验。"
     }
-  ]
+  ],
+  "result_recorded_at": "2026-12-11T22:09:45+08:00",
+  "evaluation_recorded_at": "2026-12-11T22:12:17+08:00",
+  "result_special_zodiac": "鸡",
+  "result_special_number": 46,
+  "evaluation": {
+    "version": "v001",
+    "main_zodiac_covered": false,
+    "main_rank": null,
+    "defense_zodiac_covered": true,
+    "defense_rank": 3,
+    "actual_position": "防三肖第3位",
+    "specific_special_number_explicitly_listed": true,
+    "specific_special_number_prioritized": false,
+    "specific_special_number_targeted": false,
+    "specific_special_number_listing_scope": "46来自传真「二二四六」原序邻位，挂牌花名宽类也列46葵花。原保留22、10及其他花名竞争，未单列优先或锁号。",
+    "pre_draw_version_proven": true,
+    "pre_draw_verification_file": "开奖前版本核验.json",
+    "certified_pre_draw_performance_included": false,
+    "reason": "GitHub服务端证实早于开奖。六图暂定版原件0/6，按完整最终版口径单列。"
+  }
 }
