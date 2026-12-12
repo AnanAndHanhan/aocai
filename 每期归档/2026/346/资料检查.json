@@ -1,0 +1,90 @@
+{
+  "year": 2026,
+  "period": 346,
+  "created_at": "2026-12-12T10:50:53+08:00",
+  "expected_materials": [
+    "澳门挂牌",
+    "澳门传真",
+    "码头诗",
+    "跑狗",
+    "跑马",
+    "管家婆"
+  ],
+  "received_files": [],
+  "missing_materials": [
+    "原始资料/01-澳门挂牌（扩展名待核）",
+    "原始资料/02-澳门传真（扩展名待核）",
+    "原始资料/03-码头诗（扩展名待核）",
+    "原始资料/04-跑狗（扩展名待核）",
+    "原始资料/05-跑马（扩展名待核）",
+    "原始资料/06-管家婆（扩展名待核）"
+  ],
+  "scope_confirmed": true,
+  "ambiguous_text": [
+    "挂牌首字怕、跑马裈、诗中扰扰与传真八挂暂录",
+    "跑马地面近9，跑狗右物、石纹与樵字待核"
+  ],
+  "previous_first_verified": true,
+  "downgrades_checked": true,
+  "status": "六图可辨，原件0/6，暂定",
+  "visible_materials_in_chat": [
+    "澳门挂牌",
+    "澳门传真",
+    "码头诗",
+    "跑狗",
+    "跑马",
+    "管家婆"
+  ],
+  "checked_at": "2026-12-12T10:51:08+08:00",
+  "previous_result": {
+    "period": 345,
+    "regular_numbers": [
+      1,
+      37,
+      23,
+      39,
+      21,
+      30
+    ],
+    "first_number": 1,
+    "first_zodiac": "马",
+    "special_number": 46,
+    "special_zodiac": "鸡"
+  },
+  "previous_result_replay_conflicts": [],
+  "effective_scope": {
+    "澳门挂牌": "怕处有鬼，挂31及爆龙仅降权",
+    "澳门传真": "当期正文与谈辞如云",
+    "码头诗": "正诗及赠诗",
+    "跑狗": "酌盈剂虚、左右开弓、画文、落、踏总15及猴冲虎",
+    "跑马": "花下晒裈、左右开弓、画文、草、微总13",
+    "管家婆": "仅鸣条愁听晓霜中"
+  },
+  "downgrades": [
+    {
+      "zodiac": "马",
+      "level": "最高",
+      "source": "345首01马"
+    },
+    {
+      "zodiac": "鼠",
+      "level": "最高",
+      "source": "挂31鼠"
+    },
+    {
+      "zodiac": "龙",
+      "level": "次级",
+      "source": "爆龙"
+    },
+    {
+      "zodiac": "猴",
+      "level": "次级",
+      "source": "跑狗猴冲虎"
+    },
+    {
+      "zodiac": "虎",
+      "level": "次级",
+      "source": "跑狗猴冲虎"
+    }
+  ]
+}

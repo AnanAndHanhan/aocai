@@ -1,0 +1,33 @@
+{
+  "year": 2026,
+  "period": 346,
+  "versions": [
+    {
+      "version": "v001",
+      "status": "provisional",
+      "formed_at": "2026-12-12T10:53:04+08:00",
+      "analysis_file": "分析-v001.md",
+      "summary_file": "总结-v001.md",
+      "main": [
+        "龙",
+        "虎",
+        "鸡",
+        "狗",
+        "猪",
+        "猴"
+      ],
+      "defense": [
+        "羊",
+        "兔",
+        "马"
+      ],
+      "evidence_file": "证据表.csv",
+      "rule_commit": "bbfdeda12486fdedc4acca7cfe2f3a44c7bc84d8",
+      "before_result_received_in_chat": true,
+      "before_actual_draw_verified": null,
+      "frozen": true,
+      "specific_number_targeted": false,
+      "note": "六图可辨，原件待补。"
+    }
+  ]
+}
