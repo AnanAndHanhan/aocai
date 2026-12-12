@@ -1,3 +1,7 @@
 {"event": "period_created", "at": "2026-12-12T10:50:53+08:00"}
 {"event": "materials_checked", "at": "2026-12-12T10:51:08+08:00", "original_files_count": 0, "previous_period": 345}
 {"event": "analysis_formed", "at": "2026-12-12T10:53:04+08:00", "version": "v001", "evidence_rows": 32}
+{"event": "annual_history_rejected", "at": "2026-12-12T22:03:38+08:00", "rows": 365, "other_year": 2025, "other_year_rows": 19}
+{"event": "draw_cross_checked", "at": "2026-12-12T22:03:38+08:00", "period": 346, "first": "30牛", "special": "18牛", "source_verify": false}
+{"event": "archive_push_timestamp_verified", "at": "2026-12-12T22:03:38+08:00", "pushed_at": "2026-12-12T10:53:17+08:00", "pre_draw_proven": true, "version_status": "provisional"}
+{"event": "semantic_review_completed", "at": "2026-12-12T22:05:52+08:00", "audit_rows": 44, "original_files_count": 0, "pixel_review_pending": true}

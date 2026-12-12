@@ -29,5 +29,25 @@
       "specific_number_targeted": false,
       "note": "六图可辨，原件待补。"
     }
-  ]
+  ],
+  "result_recorded_at": "2026-12-12T22:03:38+08:00",
+  "evaluation_recorded_at": "2026-12-12T22:05:52+08:00",
+  "result_special_zodiac": "牛",
+  "result_special_number": 18,
+  "evaluation": {
+    "version": "v001",
+    "main_zodiac_covered": false,
+    "main_rank": null,
+    "defense_zodiac_covered": false,
+    "defense_rank": null,
+    "actual_position": "其余三肖第2位",
+    "specific_special_number_explicitly_listed": true,
+    "specific_special_number_prioritized": false,
+    "specific_special_number_targeted": false,
+    "specific_special_number_listing_scope": "两图同印「左右开弓」下与05虎并列的同名大将条件，未单列优先或锁号。",
+    "pre_draw_version_proven": true,
+    "pre_draw_verification_file": "开奖前版本核验.json",
+    "certified_pre_draw_performance_included": false,
+    "reason": "GitHub服务端证实早于开奖。六图暂定版原件0/6，按完整最终版口径单列。"
+  }
 }
