@@ -1,0 +1,90 @@
+{
+  "year": 2026,
+  "period": 347,
+  "created_at": "2026-12-13T17:14:27+08:00",
+  "expected_materials": [
+    "澳门挂牌",
+    "澳门传真",
+    "码头诗",
+    "跑狗",
+    "跑马",
+    "管家婆"
+  ],
+  "received_files": [],
+  "missing_materials": [
+    "原始资料/01-澳门挂牌（扩展名待核）",
+    "原始资料/02-澳门传真（扩展名待核）",
+    "原始资料/03-码头诗（扩展名待核）",
+    "原始资料/04-跑狗（扩展名待核）",
+    "原始资料/05-跑马（扩展名待核）",
+    "原始资料/06-管家婆（扩展名待核）"
+  ],
+  "scope_confirmed": true,
+  "ambiguous_text": [
+    "两图红字首字暂读诛，跑马转经暂录",
+    "筒端似6或旋纹，左下红色物未辨，跑狗席状物白块未定"
+  ],
+  "previous_first_verified": true,
+  "downgrades_checked": true,
+  "status": "六图会话可辨，原件0/6，暂定",
+  "visible_materials_in_chat": [
+    "管家婆",
+    "跑马",
+    "跑狗",
+    "码头诗",
+    "澳门传真",
+    "澳门挂牌"
+  ],
+  "effective_scope": {
+    "澳门挂牌": "天王下界，挂15与爆鸡只作降权",
+    "澳门传真": "当期正文及四海五湖",
+    "码头诗": "当期正诗及赠诗",
+    "跑狗": "筑室道谋、诛求无厌、画文、空、勤总13及底部鸡冲兔",
+    "跑马": "锋芒毕露、诛求无厌、画文、莫、腾总13",
+    "管家婆": "只取红云塞路东风紧"
+  },
+  "checked_at": "2026-12-13T17:14:44+08:00",
+  "previous_result": {
+    "period": 346,
+    "regular_numbers": [
+      30,
+      15,
+      36,
+      20,
+      5,
+      47
+    ],
+    "first_number": 30,
+    "first_zodiac": "牛",
+    "special_number": 18,
+    "special_zodiac": "牛"
+  },
+  "previous_result_replay_conflicts": [],
+  "downgrades": [
+    {
+      "source": "346首30牛",
+      "zodiac": "牛",
+      "level": "最高"
+    },
+    {
+      "source": "挂15龙",
+      "zodiac": "龙",
+      "level": "最高"
+    },
+    {
+      "source": "爆鸡",
+      "zodiac": "鸡",
+      "level": "次级"
+    },
+    {
+      "source": "跑狗鸡冲兔",
+      "zodiac": "鸡",
+      "level": "次级"
+    },
+    {
+      "source": "跑狗鸡冲兔",
+      "zodiac": "兔",
+      "level": "次级"
+    }
+  ]
+}
