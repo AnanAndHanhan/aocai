@@ -2,3 +2,7 @@
 {"event": "scope_and_replay_checked", "at": "2026-12-13T17:14:44+08:00", "visible": 6, "originals": 0}
 {"event": "analysis_formed", "at": "2026-12-13T17:18:25+08:00", "version": "v001", "evidence_rows": 36}
 {"event": "snapshot_created", "at": "2026-12-13T17:18:42+08:00", "version": "v001"}
+{"event": "annual_history_rejected", "at": "2026-12-13T22:00:07+08:00", "rows": 365, "other_year": 2025, "other_year_rows": 18}
+{"event": "draw_cross_checked", "at": "2026-12-13T22:00:07+08:00", "period": 347, "first": "46鸡", "special": "02蛇", "source_verify": false}
+{"event": "archive_push_timestamp_verified", "at": "2026-12-13T22:00:07+08:00", "pushed_at": "2026-12-13T17:18:49+08:00", "pre_draw_proven": true, "version_status": "provisional"}
+{"event": "semantic_review_completed", "at": "2026-12-13T22:01:27+08:00", "audit_rows": 49, "original_files_count": 0, "pixel_review_pending": true}
