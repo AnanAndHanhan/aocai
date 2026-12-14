@@ -1,0 +1,3 @@
+{"event": "annual_history_rejected", "at": "2026-12-14T22:03:55+08:00", "rows": 365, "other_year": 2025, "other_year_rows": 17}
+{"event": "draw_cross_checked", "at": "2026-12-14T22:03:55+08:00", "period": 348, "first": "43鼠", "special": "23猴", "source_verify": false}
+{"event": "no_current_materials_reviewed", "at": "2026-12-14T22:04:30+08:00", "period": 348, "original_files_count": 0, "frozen_versions_count": 0}
