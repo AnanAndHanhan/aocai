@@ -1,0 +1,91 @@
+{
+  "year": 2026,
+  "period": 349,
+  "created_at": "2026-12-15T13:07:51+08:00",
+  "expected_materials": [
+    "澳门挂牌",
+    "澳门传真",
+    "码头诗",
+    "跑狗",
+    "跑马",
+    "管家婆"
+  ],
+  "received_files": [],
+  "missing_materials": [
+    "原始资料/01-澳门挂牌（扩展名待核）",
+    "原始资料/02-澳门传真（扩展名待核）",
+    "原始资料/03-码头诗（扩展名待核）",
+    "原始资料/04-跑狗（扩展名待核）",
+    "原始资料/05-跑马（扩展名待核）",
+    "原始资料/06-管家婆（扩展名待核）"
+  ],
+  "scope_confirmed": true,
+  "ambiguous_text": [
+    "跑马题首暂读曙，诗中沈沈及笼后两字待核，左下双环和树干纹样未定",
+    "两图动物种属未定，跑狗地面近9、坡面五点折线只按疑形",
+    "挂牌县字、码头杞梓与传真遇一断句按图暂录"
+  ],
+  "previous_first_verified": true,
+  "downgrades_checked": true,
+  "status": "会话六图可读，原件0/6，暂定",
+  "visible_materials_in_chat": [
+    "管家婆",
+    "跑马",
+    "跑狗",
+    "码头诗",
+    "澳门传真",
+    "澳门挂牌"
+  ],
+  "effective_scope": {
+    "澳门挂牌": "破家县令，挂47与爆兔仅降权",
+    "澳门传真": "当期正文和金枝玉叶",
+    "码头诗": "正诗及赠诗",
+    "跑狗": "知命不忧、纵横捭阖、画文、寿、归总5、底部猪冲蛇",
+    "跑马": "曙后星孤、纵横捭阖、画文、乐、跃总11",
+    "管家婆": "仅当期红字春来江水绿如蓝"
+  },
+  "checked_at": "2026-12-15T13:08:23+08:00",
+  "previous_result": {
+    "period": 348,
+    "regular_numbers": [
+      43,
+      12,
+      15,
+      31,
+      17,
+      26
+    ],
+    "first_number": 43,
+    "first_zodiac": "鼠",
+    "special_number": 23,
+    "special_zodiac": "猴"
+  },
+  "previous_result_replay_conflicts": [],
+  "downgrades": [
+    {
+      "source": "348首43鼠",
+      "zodiac": "鼠",
+      "level": "最高"
+    },
+    {
+      "source": "挂47猴",
+      "zodiac": "猴",
+      "level": "最高"
+    },
+    {
+      "source": "爆兔",
+      "zodiac": "兔",
+      "level": "次级"
+    },
+    {
+      "source": "跑狗猪冲蛇",
+      "zodiac": "猪",
+      "level": "次级"
+    },
+    {
+      "source": "跑狗猪冲蛇",
+      "zodiac": "蛇",
+      "level": "次级"
+    }
+  ]
+}
