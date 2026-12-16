@@ -29,5 +29,25 @@
       "specific_number_targeted": false,
       "note": "六图会话可辨，原件待补。"
     }
-  ]
+  ],
+  "result_recorded_at": "2026-12-16T22:05:03+08:00",
+  "evaluation_recorded_at": "2026-12-16T22:06:42+08:00",
+  "result_special_zodiac": "虎",
+  "result_special_number": 17,
+  "evaluation": {
+    "version": "v001",
+    "main_zodiac_covered": true,
+    "main_rank": 5,
+    "defense_zodiac_covered": false,
+    "defense_rank": null,
+    "actual_position": "主六肖第5位",
+    "specific_special_number_explicitly_listed": false,
+    "specific_special_number_prioritized": false,
+    "specific_special_number_targeted": false,
+    "specific_special_number_listing_scope": "原比较05虎大将和29虎武士，未列17虎大王，也未锁单号。",
+    "pre_draw_version_proven": true,
+    "pre_draw_verification_file": "开奖前版本核验.json",
+    "certified_pre_draw_performance_included": false,
+    "reason": "GitHub服务端证实推送早于开奖。原版属于暂定稿，六份原件未入库，单列，不纳完整最终版主评估。"
+  }
 }
