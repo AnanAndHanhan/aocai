@@ -1,0 +1,92 @@
+{
+  "year": 2026,
+  "period": 351,
+  "created_at": "2026-12-17T12:49:23+08:00",
+  "expected_materials": [
+    "澳门挂牌",
+    "澳门传真",
+    "码头诗",
+    "跑狗",
+    "跑马",
+    "管家婆"
+  ],
+  "received_files": [],
+  "missing_materials": [
+    "原始资料/01-澳门挂牌（扩展名待核）",
+    "原始资料/02-澳门传真（扩展名待核）",
+    "原始资料/03-码头诗（扩展名待核）",
+    "原始资料/04-跑狗（扩展名待核）",
+    "原始资料/05-跑马（扩展名待核）",
+    "原始资料/06-管家婆（扩展名待核）"
+  ],
+  "scope_confirmed": true,
+  "ambiguous_text": [
+    "管家婆鬓字、两图红字擢暂按会话字形录入",
+    "跑狗题暂读芝焚蕙叹，井沿边数、交缠树干、右下枝形不取数字",
+    "跑马诗捧、谕字及空中器物与红色道具种类待核",
+    "挂牌末字暂读骸，保留原写；爆肖暂读鼠"
+  ],
+  "previous_first_verified": true,
+  "downgrades_checked": true,
+  "status": "会话六图可读，原件0/6，暂定",
+  "visible_materials_in_chat": [
+    "管家婆",
+    "跑马",
+    "跑狗",
+    "码头诗",
+    "澳门传真",
+    "澳门挂牌"
+  ],
+  "effective_scope": {
+    "管家婆": "仅当期红字雪鬓同归七里滩",
+    "跑马": "反败为胜、擢发难数、画文、容、绝总9",
+    "跑狗": "芝焚蕙叹、擢发难数、画文、思、付总5、底部牛冲羊",
+    "码头诗": "正诗及赠诗",
+    "澳门传真": "当期正文与百家争鸣",
+    "澳门挂牌": "起死回骸，挂38与爆鼠仅降权"
+  },
+  "checked_at": "2026-12-17T12:49:23+08:00",
+  "previous_result": {
+    "period": 350,
+    "regular_numbers": [
+      15,
+      39,
+      37,
+      7,
+      23,
+      20
+    ],
+    "first_number": 15,
+    "first_zodiac": "龙",
+    "special_number": 17,
+    "special_zodiac": "虎"
+  },
+  "previous_result_replay_conflicts": [],
+  "downgrades": [
+    {
+      "source": "350首15龙",
+      "zodiac": "龙",
+      "level": "最高"
+    },
+    {
+      "source": "挂38蛇",
+      "zodiac": "蛇",
+      "level": "最高"
+    },
+    {
+      "source": "爆鼠",
+      "zodiac": "鼠",
+      "level": "次级"
+    },
+    {
+      "source": "跑狗牛冲羊",
+      "zodiac": "牛",
+      "level": "次级"
+    },
+    {
+      "source": "跑狗牛冲羊",
+      "zodiac": "羊",
+      "level": "次级"
+    }
+  ]
+}
