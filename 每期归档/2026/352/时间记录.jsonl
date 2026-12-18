@@ -1,0 +1,4 @@
+{"event": "period_created", "at": "2026-12-18T10:45:46+08:00"}
+{"event": "scope_and_replay_checked", "at": "2026-12-18T10:45:46+08:00", "visible": 6, "originals": 0, "previous_period": 351}
+{"event": "analysis_formed", "at": "2026-12-18T10:48:05+08:00", "version": "v001", "evidence_rows": 32}
+{"event": "snapshot_created", "at": "2026-12-18T10:48:19+08:00", "version": "v001"}
