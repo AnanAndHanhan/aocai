@@ -1,0 +1,53 @@
+{
+  "year": 2026,
+  "period": 352,
+  "lottery": "新澳门六合彩",
+  "draw_time": "2026-12-18T21:32:32+08:00",
+  "numbers": [
+    31,
+    2,
+    23,
+    12,
+    44,
+    17,
+    16
+  ],
+  "zodiacs": [
+    "鼠",
+    "蛇",
+    "猴",
+    "羊",
+    "猪",
+    "虎",
+    "兔"
+  ],
+  "regular_numbers": [
+    31,
+    2,
+    23,
+    12,
+    44,
+    17
+  ],
+  "special_number": 16,
+  "first_number": 31,
+  "first_zodiac": "鼠",
+  "special_zodiac": "兔",
+  "source": "https://history.macaumarksix.com/history/macaujc2/expect/2026352",
+  "fetched_at": "2026-12-18T22:02:45+08:00",
+  "source_file": "数据/来源/2026-62cfa42e00a8.json",
+  "latest_source": "https://macaumarksix.com/api/macaujc2.com",
+  "latest_evidence": "开奖来源/实时新澳门六合彩.json",
+  "source_verify": false,
+  "cross_checked_at": "2026-12-18T22:02:58+08:00",
+  "wave_colors": [
+    "蓝",
+    "红",
+    "红",
+    "红",
+    "绿",
+    "绿",
+    "绿"
+  ],
+  "validation_note": "年度混年整批拒绝。实时与352单期完整行一致，仅补352，原verify=false保留。"
+}
