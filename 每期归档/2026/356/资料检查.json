@@ -1,0 +1,92 @@
+{
+  "year": 2026,
+  "period": 356,
+  "created_at": "2026-12-22T20:30:51+08:00",
+  "expected_materials": [
+    "澳门挂牌",
+    "澳门传真",
+    "码头诗",
+    "跑狗",
+    "跑马",
+    "管家婆"
+  ],
+  "received_files": [],
+  "missing_materials": [
+    "原始资料/01-澳门挂牌（扩展名待核）",
+    "原始资料/02-澳门传真（扩展名待核）",
+    "原始资料/03-码头诗（扩展名待核）",
+    "原始资料/04-跑狗（扩展名待核）",
+    "原始资料/05-跑马（扩展名待核）",
+    "原始资料/06-管家婆（扩展名待核）"
+  ],
+  "scope_confirmed": true,
+  "ambiguous_text": [
+    "管家婆下领袍按图暂录，领字及句法待原件",
+    "跑马诗曲渚、浑无酒暂录，左侧葫芦状物、红形、手持物及丹炉烟线细节待核",
+    "跑狗题暂读以规为瑱，竿端卷状物、扶坐处、系绳及浅湾小形待核",
+    "挂牌四字暂录荡魂摄魄，末字魄及爆肖猪待原件"
+  ],
+  "previous_first_verified": true,
+  "downgrades_checked": true,
+  "status": "会话六图可读，原件0/6，暂定",
+  "visible_materials_in_chat": [
+    "管家婆",
+    "跑马",
+    "跑狗",
+    "码头诗",
+    "澳门传真",
+    "澳门挂牌"
+  ],
+  "effective_scope": {
+    "管家婆": "仅当期红字粗布宽衣下领袍",
+    "跑马": "陈善闭邪、衣冠枭獍、画文、焚、修总9",
+    "跑狗": "以规为瑱、衣冠枭獍、画文、卷、斜总11、底部马冲鼠",
+    "码头诗": "正诗及赠诗",
+    "澳门传真": "当期正文与百炼成钢",
+    "澳门挂牌": "荡魂摄魄，挂04与爆猪仅降权"
+  },
+  "checked_at": "2026-12-22T20:30:51+08:00",
+  "previous_result": {
+    "period": 355,
+    "regular_numbers": [
+      5,
+      12,
+      21,
+      20,
+      42,
+      1
+    ],
+    "first_number": 5,
+    "first_zodiac": "虎",
+    "special_number": 6,
+    "special_zodiac": "牛"
+  },
+  "previous_result_replay_conflicts": [],
+  "downgrades": [
+    {
+      "source": "355首05虎",
+      "zodiac": "虎",
+      "level": "最高"
+    },
+    {
+      "source": "挂04兔",
+      "zodiac": "兔",
+      "level": "最高"
+    },
+    {
+      "source": "爆猪",
+      "zodiac": "猪",
+      "level": "次级"
+    },
+    {
+      "source": "跑狗马冲鼠",
+      "zodiac": "马",
+      "level": "次级"
+    },
+    {
+      "source": "跑狗马冲鼠",
+      "zodiac": "鼠",
+      "level": "次级"
+    }
+  ]
+}

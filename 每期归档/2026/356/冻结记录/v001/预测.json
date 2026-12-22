@@ -1,0 +1,27 @@
+{
+  "version": "v001",
+  "status": "provisional",
+  "formed_at": "2026-12-22T20:33:05+08:00",
+  "analysis_file": "分析-v001.md",
+  "summary_file": "总结-v001.md",
+  "main": [
+    "狗",
+    "牛",
+    "蛇",
+    "猴",
+    "羊",
+    "鸡"
+  ],
+  "defense": [
+    "龙",
+    "兔",
+    "鼠"
+  ],
+  "evidence_file": "证据表.csv",
+  "rule_commit": "72f548bb28b0f2647a7809901a6ff2bed3ef24e4",
+  "before_result_received_in_chat": true,
+  "before_actual_draw_verified": null,
+  "frozen": true,
+  "specific_number_targeted": false,
+  "note": "六图会话可辨，原件待补。"
+}
