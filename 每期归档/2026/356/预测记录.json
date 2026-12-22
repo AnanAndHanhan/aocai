@@ -29,5 +29,25 @@
       "specific_number_targeted": false,
       "note": "六图会话可辨，原件待补。"
     }
-  ]
+  ],
+  "result_recorded_at": "2026-12-22T21:58:13+08:00",
+  "evaluation_recorded_at": "2026-12-22T21:59:05+08:00",
+  "result_special_zodiac": "兔",
+  "result_special_number": 40,
+  "evaluation": {
+    "version": "v001",
+    "main_zodiac_covered": false,
+    "main_rank": null,
+    "defense_zodiac_covered": true,
+    "defense_rank": 2,
+    "actual_position": "防三肖第2位",
+    "specific_special_number_explicitly_listed": true,
+    "specific_special_number_prioritized": false,
+    "specific_special_number_targeted": false,
+    "specific_special_number_listing_scope": "原在跑马丹炉画文和传真火纳音比较中列出40炉中火，保留41、49竞争。兔列防2，原号未优先指定或锁定。",
+    "pre_draw_version_proven": true,
+    "pre_draw_verification_file": "开奖前版本核验.json",
+    "certified_pre_draw_performance_included": false,
+    "reason": "GitHub服务端证实推送早于开奖。原版属于暂定稿，六份原件未入库，单列，不纳完整最终版主评估。"
+  }
 }
