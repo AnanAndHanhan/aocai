@@ -1,0 +1,92 @@
+{
+  "year": 2026,
+  "period": 357,
+  "created_at": "2026-12-23T12:30:58+08:00",
+  "expected_materials": [
+    "澳门挂牌",
+    "澳门传真",
+    "码头诗",
+    "跑狗",
+    "跑马",
+    "管家婆"
+  ],
+  "received_files": [],
+  "missing_materials": [
+    "原始资料/01-澳门挂牌（扩展名待核）",
+    "原始资料/02-澳门传真（扩展名待核）",
+    "原始资料/03-码头诗（扩展名待核）",
+    "原始资料/04-跑狗（扩展名待核）",
+    "原始资料/05-跑马（扩展名待核）",
+    "原始资料/06-管家婆（扩展名待核）"
+  ],
+  "scope_confirmed": true,
+  "ambiguous_text": [
+    "管家婆暂录泉试云龙花乳泛，试字与云龙指代待核",
+    "跑马诗频增嘻、解无藤照会话字形暂录；绳在兔身位置、篱木及石形待核",
+    "跑狗石孔、柴扉和空中飞影只记可见画面，具体形似数字不确认",
+    "传真最后两句暂录眨眼飘移、轻松一站；挂牌暂录重光累洽"
+  ],
+  "previous_first_verified": true,
+  "downgrades_checked": true,
+  "status": "会话六图可读，原件0/6，暂定",
+  "visible_materials_in_chat": [
+    "管家婆",
+    "跑马",
+    "跑狗",
+    "码头诗",
+    "澳门传真",
+    "澳门挂牌"
+  ],
+  "effective_scope": {
+    "管家婆": "仅当期红字泉试云龙花乳泛",
+    "跑马": "赤绳系足、逊志时敏、画文、勿、陌总8",
+    "跑狗": "以辞害意、逊志时敏、画文、苍、归总5、底部羊冲牛",
+    "码头诗": "正诗及赠诗",
+    "澳门传真": "当期正文和挖空心思",
+    "澳门挂牌": "重光累洽，挂26与爆鸡仅降权"
+  },
+  "checked_at": "2026-12-23T12:30:58+08:00",
+  "previous_result": {
+    "period": 356,
+    "regular_numbers": [
+      39,
+      24,
+      37,
+      26,
+      41,
+      33
+    ],
+    "first_number": 39,
+    "first_zodiac": "龙",
+    "special_number": 40,
+    "special_zodiac": "兔"
+  },
+  "previous_result_replay_conflicts": [],
+  "downgrades": [
+    {
+      "source": "356首39龙",
+      "zodiac": "龙",
+      "level": "最高"
+    },
+    {
+      "source": "挂26蛇",
+      "zodiac": "蛇",
+      "level": "最高"
+    },
+    {
+      "source": "爆鸡",
+      "zodiac": "鸡",
+      "level": "次级"
+    },
+    {
+      "source": "跑狗羊冲牛",
+      "zodiac": "羊",
+      "level": "次级"
+    },
+    {
+      "source": "跑狗羊冲牛",
+      "zodiac": "牛",
+      "level": "次级"
+    }
+  ]
+}
