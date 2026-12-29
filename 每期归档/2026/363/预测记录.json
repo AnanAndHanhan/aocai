@@ -1,0 +1,33 @@
+{
+  "year": 2026,
+  "period": 363,
+  "versions": [
+    {
+      "version": "v001",
+      "status": "provisional",
+      "formed_at": "2026-12-29T20:33:47+08:00",
+      "analysis_file": "分析-v001.md",
+      "summary_file": "总结-v001.md",
+      "main": [
+        "龙",
+        "虎",
+        "鼠",
+        "马",
+        "羊",
+        "蛇"
+      ],
+      "defense": [
+        "牛",
+        "猴",
+        "鸡"
+      ],
+      "evidence_file": "证据表.csv",
+      "rule_commit": "036a9f3cfed0c4ffaba9b61eb15146d5771177ed",
+      "before_result_received_in_chat": true,
+      "before_actual_draw_verified": null,
+      "frozen": true,
+      "specific_number_targeted": false,
+      "note": "会话六图可读，原件0/6。15龙、29虎及条件43鼠集中比较，未锁单号。"
+    }
+  ]
+}
