@@ -1,0 +1,32 @@
+{
+  "verified_at": "2026-12-29T22:02:22+08:00",
+  "version": "v001",
+  "source": "https://api.github.com/repos/AnanAndHanhan/aocai/activity?ref=refs%2Fheads%2Fmain&activity_type=push&per_page=15",
+  "activity_read_at": "2026-12-29T22:01:52+08:00",
+  "activity_response_sha256": "68ac0df78b61353287a9ee7d70dc0cf851f3bb591479901781730121c7887f38",
+  "activity": {
+    "id": 57343649455,
+    "ref": "refs/heads/main",
+    "activity_type": "push",
+    "after": "bbb2861a794c21112edadf77fa219467b5185407",
+    "before": "036a9f3cfed0c4ffaba9b61eb15146d5771177ed",
+    "timestamp": "2026-12-29T12:34:05Z"
+  },
+  "pushed_at": "2026-12-29T20:34:05+08:00",
+  "draw_time": "2026-12-29T21:32:32+08:00",
+  "seconds_before_draw": 3507,
+  "pre_draw_proven": true,
+  "version_status": "provisional",
+  "main_evaluation_eligible": false,
+  "hashes_at_push": {
+    "分析-v001.md": "9e659a5f5e1d414eed39396960e7fe9b332eb44bbd7ac0a29435a094c0135794",
+    "总结-v001.md": "5a032e97172c97dd31b56a7bafc68bb5a74d4416e317ce6683ebf4b3bc7c4163",
+    "证据表.csv": "4bbc2da4c2fda28262c6b751054d1c32e54d1c1115ba824ea07709b7955d8f42",
+    "预测记录.json": "45afbd5867ec5456ad066de9894f613685955cba57453c9a7d7dce9d5c2cd704",
+    "冻结记录/v001/分析.md": "9e659a5f5e1d414eed39396960e7fe9b332eb44bbd7ac0a29435a094c0135794",
+    "冻结记录/v001/预测.json": "5a92b6e9831a2b501ac3a102b0726d615ea1b1eecf85058536a9df2531b510d8",
+    "冻结记录/v001/凭据.json": "241f138d35e7ee34bde4cddc81acde1bbd81354557027ff3645c4bf74db9dc6e",
+    "时间记录.jsonl": "ee65e4468aa97b26518db6b0811c2300ca374d71787b5184720a3153cdabf85f"
+  },
+  "note": "GitHub服务端活动确认v001早于实际开奖进入main。追加评价和事件前，所列文件逐字节比对。六份原件未入库，暂定版按项目口径单列。"
+}

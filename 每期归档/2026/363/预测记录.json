@@ -29,5 +29,25 @@
       "specific_number_targeted": false,
       "note": "会话六图可读，原件0/6。15龙、29虎及条件43鼠集中比较，未锁单号。"
     }
-  ]
+  ],
+  "result_recorded_at": "2026-12-29T22:02:22+08:00",
+  "evaluation_recorded_at": "2026-12-29T22:03:55+08:00",
+  "result_special_zodiac": "鼠",
+  "result_special_number": 7,
+  "evaluation": {
+    "version": "v001",
+    "main_zodiac_covered": true,
+    "main_rank": 3,
+    "defense_zodiac_covered": false,
+    "defense_rank": null,
+    "actual_position": "主六肖第3位",
+    "specific_special_number_explicitly_listed": true,
+    "specific_special_number_prioritized": false,
+    "specific_special_number_targeted": false,
+    "specific_special_number_listing_scope": "E018单七明列07鼠，E017原列07壁上土，E019号码栏列07。原集中比较及鼠段以43为主要号码，尚未比较07与43的同号证据强弱。",
+    "pre_draw_version_proven": true,
+    "pre_draw_verification_file": "开奖前版本核验.json",
+    "certified_pre_draw_performance_included": false,
+    "reason": "GitHub服务端证实本暂定版早于实际开奖。六份原件未入库，按暂定版单列，完整最终版主评估样本未增加。"
+  }
 }
