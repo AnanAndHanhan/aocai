@@ -29,5 +29,25 @@
       "specific_number_targeted": false,
       "note": "会话六图可读，原件0/6。14／26／38蛇、04兔与46鸡集中比较，未锁单号。"
     }
-  ]
+  ],
+  "result_recorded_at": "2026-12-30T22:02:37+08:00",
+  "evaluation_recorded_at": "2026-12-30T22:04:08+08:00",
+  "result_special_zodiac": "牛",
+  "result_special_number": 42,
+  "evaluation": {
+    "version": "v001",
+    "main_zodiac_covered": true,
+    "main_rank": 5,
+    "defense_zodiac_covered": false,
+    "defense_rank": null,
+    "actual_position": "主六肖第5位",
+    "specific_special_number_explicitly_listed": true,
+    "specific_special_number_prioritized": false,
+    "specific_special_number_targeted": false,
+    "specific_special_number_listing_scope": "E004明确以42牛荷花为待证水边候选，E005及E010是花种宽比较，E020号码栏另列42。原牛段主要比较06及30，未优先指定42或锁定单号。",
+    "pre_draw_version_proven": true,
+    "pre_draw_verification_file": "开奖前版本核验.json",
+    "certified_pre_draw_performance_included": false,
+    "reason": "GitHub服务端证实本暂定版早于实际开奖。六份原件未入库，按暂定版单列，完整最终版主评估样本未增加。"
+  }
 }
