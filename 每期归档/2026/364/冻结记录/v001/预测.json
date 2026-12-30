@@ -1,0 +1,27 @@
+{
+  "version": "v001",
+  "status": "provisional",
+  "formed_at": "2026-12-30T10:54:28+08:00",
+  "analysis_file": "分析-v001.md",
+  "summary_file": "总结-v001.md",
+  "main": [
+    "蛇",
+    "兔",
+    "鸡",
+    "羊",
+    "牛",
+    "猴"
+  ],
+  "defense": [
+    "龙",
+    "狗",
+    "鼠"
+  ],
+  "evidence_file": "证据表.csv",
+  "rule_commit": "bfa69beabf0d16a6f0ac576a4149ced171df9bbb",
+  "before_result_received_in_chat": true,
+  "before_actual_draw_verified": null,
+  "frozen": true,
+  "specific_number_targeted": false,
+  "note": "会话六图可读，原件0/6。14／26／38蛇、04兔与46鸡集中比较，未锁单号。"
+}

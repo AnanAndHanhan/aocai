@@ -1,0 +1,43 @@
+{
+  "source": "本轮会话内嵌六图",
+  "visible_count": 6,
+  "original_count": 0,
+  "materials": [
+    {
+      "type": "管家婆",
+      "path": null,
+      "sha256": null,
+      "received_at": null
+    },
+    {
+      "type": "跑马",
+      "path": null,
+      "sha256": null,
+      "received_at": null
+    },
+    {
+      "type": "跑狗",
+      "path": null,
+      "sha256": null,
+      "received_at": null
+    },
+    {
+      "type": "码头诗",
+      "path": null,
+      "sha256": null,
+      "received_at": null
+    },
+    {
+      "type": "澳门传真",
+      "path": null,
+      "sha256": null,
+      "received_at": null
+    },
+    {
+      "type": "澳门挂牌",
+      "path": null,
+      "sha256": null,
+      "received_at": null
+    }
+  ]
+}
