@@ -1,0 +1,36 @@
+{
+  "checked_at": "2026-12-31T22:02:54+08:00",
+  "expect": "2026365",
+  "lottery": "新澳门六合彩",
+  "accepted_source": "https://history.macaumarksix.com/history/macaujc2/y/2026",
+  "source_verify": false,
+  "annual": {
+    "url": "https://history.macaumarksix.com/history/macaujc2/y/2026",
+    "saved_at": "2026-12-31T22:01:40+08:00",
+    "sha256": "95e885618c8ab6034f172ea3aaff19fa53751d759d3dfa5ddab3ce3615c0a819",
+    "raw_path": "数据/来源/2026-95e885618c8a.json",
+    "path_relative_to": "仓库根目录",
+    "rows": 365,
+    "years": {
+      "2026": 365
+    },
+    "accepted": true
+  },
+  "live": {
+    "url": "https://macaumarksix.com/api/macaujc2.com",
+    "saved_at": "2026-12-31T22:01:40+08:00",
+    "sha256": "347e30127f7090af3efa16dda948ddf4f4a091c80cd2912b647d83b2270efff3",
+    "raw_path": "开奖来源/实时新澳门六合彩.json",
+    "path_relative_to": "本期目录"
+  },
+  "single": {
+    "url": "https://history.macaumarksix.com/history/macaujc2/expect/2026365",
+    "saved_at": "2026-12-31T22:01:40+08:00",
+    "sha256": "4660baeba4af1aec16d8868093920852eeaae1dfee12e35eb750b1c406bc8de5",
+    "raw_path": "开奖来源/单期新澳门六合彩.json",
+    "path_relative_to": "本期目录"
+  },
+  "rows_equal": true,
+  "old_records_identical": 224,
+  "checks": "实时、同一期历史与年度中的完整原行一致，核对彩种8、期号、实际开奖时刻、原序七码、号码唯一、生肖及七个波色。结构化范围141—365，旧224条内容一致。首38蛇绿波，特41虎蓝波。"
+}
