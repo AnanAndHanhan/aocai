@@ -1,0 +1,46 @@
+{
+  "source_page": "https://macaujc.com/",
+  "source": "https://history.macaumarksix.com/history/macaujc2/expect/2027001",
+  "fetched_at": "2027-01-01T21:59:07+08:00",
+  "source_file": "数据/来源/2027-ced92eae1303.json",
+  "source_sha256": "ced92eae1303eb4d3a505278d499bdc5bbfd4f0ca3d46e45334ab4615544d032",
+  "validation_note": "逐期核验记录。本次来源与生肖核验范围为2027001当期七码。",
+  "records": [
+    {
+      "year": 2027,
+      "period": 1,
+      "lottery": "新澳门六合彩",
+      "draw_time": "2027-01-01T21:32:32+08:00",
+      "numbers": [
+        19,
+        34,
+        39,
+        27,
+        13,
+        28,
+        43
+      ],
+      "zodiacs": [
+        "鼠",
+        "鸡",
+        "龙",
+        "龙",
+        "马",
+        "兔",
+        "鼠"
+      ],
+      "regular_numbers": [
+        19,
+        34,
+        39,
+        27,
+        13,
+        28
+      ],
+      "special_number": 43,
+      "first_number": 19,
+      "first_zodiac": "鼠",
+      "special_zodiac": "鼠"
+    }
+  ]
+}

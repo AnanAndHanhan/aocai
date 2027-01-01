@@ -1,0 +1,75 @@
+{
+  "checked_at": "2027-01-01T22:00:57+08:00",
+  "expect": "2027001",
+  "lottery": "新澳门六合彩",
+  "rows_equal": true,
+  "source_verify": false,
+  "accepted_source": "https://history.macaumarksix.com/history/macaujc2/expect/2027001",
+  "single_raw_path": "数据/来源/2027-ced92eae1303.json",
+  "single_sha256": "ced92eae1303eb4d3a505278d499bdc5bbfd4f0ca3d46e45334ab4615544d032",
+  "single_saved_at": "2027-01-01T21:59:07+08:00",
+  "live_source": "https://macaumarksix.com/api/macaujc2.com",
+  "live_raw_path": "开奖来源/实时新澳门六合彩.json",
+  "live_sha256": "3e0b271985f23feba0ef08531a6024271d946dcc4ef7585f00e2e438816c3fcb",
+  "live_saved_at": "2027-01-01T21:59:07+08:00",
+  "rejected_annual_source": {
+    "url": "https://history.macaumarksix.com/history/macaujc2/y/2027",
+    "saved_at": "2027-01-01T21:59:06+08:00",
+    "sha256": "69011ccee5bfe0b7316a05f59aa2cd38095d91e3266c760e8001a5fa07e7f739",
+    "raw_path": "开奖来源/年度2027-拒绝原件.json",
+    "rows": 365,
+    "years": {
+      "2027": 1,
+      "2026": 364
+    },
+    "accepted": false,
+    "reason": "2027年度数据混入364条2026年记录，整批拒绝。"
+  },
+  "sync_history_error": "当前号码生肖表仅确认2026年，其他年份需先更新映射",
+  "mapping_scope": "2027001当期七码",
+  "mapping_comparison": [
+    {
+      "number": 19,
+      "zodiac": "鼠",
+      "reference_year": 2026,
+      "reference_period": 365
+    },
+    {
+      "number": 34,
+      "zodiac": "鸡",
+      "reference_year": 2026,
+      "reference_period": 353
+    },
+    {
+      "number": 39,
+      "zodiac": "龙",
+      "reference_year": 2026,
+      "reference_period": 356
+    },
+    {
+      "number": 27,
+      "zodiac": "龙",
+      "reference_year": 2026,
+      "reference_period": 360
+    },
+    {
+      "number": 13,
+      "zodiac": "马",
+      "reference_year": 2026,
+      "reference_period": 360
+    },
+    {
+      "number": 28,
+      "zodiac": "兔",
+      "reference_year": 2026,
+      "reference_period": 342
+    },
+    {
+      "number": 43,
+      "zodiac": "鼠",
+      "reference_year": 2026,
+      "reference_period": 353
+    }
+  ],
+  "checks": "已核期号、彩种8、时刻、七码原序和唯一性、号码生肖、波色。首19鼠红波，特43鼠绿波。本期采用指定实时与单期完整原行所列生肖，与2026已确认表及相同号码最近一笔已核验记录逐项一致。范围限2027001的七码。"
+}
