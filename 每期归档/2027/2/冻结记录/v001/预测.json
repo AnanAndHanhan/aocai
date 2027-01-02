@@ -1,0 +1,27 @@
+{
+  "version": "v001",
+  "status": "provisional",
+  "formed_at": "2027-01-02T12:09:59+08:00",
+  "analysis_file": "分析-v001.md",
+  "summary_file": "总结-v001.md",
+  "main": [
+    "龙",
+    "狗",
+    "猪",
+    "羊",
+    "鸡",
+    "牛"
+  ],
+  "defense": [
+    "兔",
+    "蛇",
+    "猴"
+  ],
+  "evidence_file": "证据表.csv",
+  "rule_commit": "fc3cc34c6cdd4d621a02d33e7137b18b0965d5a0",
+  "before_result_received_in_chat": true,
+  "before_actual_draw_verified": null,
+  "frozen": true,
+  "specific_number_targeted": false,
+  "note": "会话六图可读，原件0/6。候选暂对照2026基础表，范围未扩展为2027年通用映射。27龙、09／45狗、08猪和12羊集中比较，未锁单号。"
+}
