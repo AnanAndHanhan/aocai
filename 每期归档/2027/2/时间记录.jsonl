@@ -1,2 +1,6 @@
 {"event": "period_created", "at": "2027-01-02T12:07:34+08:00"}
 {"event": "analysis_formed", "at": "2027-01-02T12:09:59+08:00", "version": "v001", "evidence_rows": 25}
+{"event": "annual_history_rejected", "at": "2027-01-02T22:05:27+08:00", "year": 2027, "rows": 365, "other_year_rows": 363}
+{"event": "draw_cross_checked", "at": "2027-01-02T22:05:27+08:00", "expect": "2027002", "first": "08猪", "special": "19鼠", "source_verify": false}
+{"event": "archive_push_timestamp_verified", "at": "2027-01-02T22:05:27+08:00", "pushed_at": "2027-01-02T12:10:20+08:00", "pre_draw_proven": true, "version_status": "provisional"}
+{"event": "semantic_review_completed", "at": "2027-01-02T22:06:59+08:00", "version": "v001", "evidence_rows": 31, "original_files": 0}

@@ -1,0 +1,53 @@
+{
+  "year": 2027,
+  "period": 2,
+  "lottery": "新澳门六合彩",
+  "draw_time": "2027-01-02T21:32:32+08:00",
+  "numbers": [
+    8,
+    47,
+    41,
+    14,
+    38,
+    6,
+    19
+  ],
+  "zodiacs": [
+    "猪",
+    "猴",
+    "虎",
+    "蛇",
+    "蛇",
+    "牛",
+    "鼠"
+  ],
+  "regular_numbers": [
+    8,
+    47,
+    41,
+    14,
+    38,
+    6
+  ],
+  "special_number": 19,
+  "first_number": 8,
+  "first_zodiac": "猪",
+  "special_zodiac": "鼠",
+  "source": "https://history.macaumarksix.com/history/macaujc2/expect/2027002",
+  "source_file": "数据/来源/2027-1a87e14ab8fd.json",
+  "fetched_at": "2027-01-02T22:04:16+08:00",
+  "source_verify": false,
+  "wave_colors": [
+    "红",
+    "蓝",
+    "蓝",
+    "蓝",
+    "绿",
+    "绿",
+    "红"
+  ],
+  "latest_source": "https://macaumarksix.com/api/macaujc2.com",
+  "latest_evidence": "开奖来源/实时新澳门六合彩.json",
+  "cross_checked_at": "2027-01-02T22:05:27+08:00",
+  "validation_note": "仅核验2027002当期七码。指定实时与单期原行的生肖与近期已核验记录、2026基础表逐项一致。"
+}

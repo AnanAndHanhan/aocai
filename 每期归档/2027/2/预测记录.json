@@ -29,5 +29,25 @@
       "specific_number_targeted": false,
       "note": "会话六图可读，原件0/6。候选暂对照2026基础表，范围未扩展为2027年通用映射。27龙、09／45狗、08猪和12羊集中比较，未锁单号。"
     }
-  ]
+  ],
+  "result_recorded_at": "2027-01-02T22:05:27+08:00",
+  "evaluation_recorded_at": "2027-01-02T22:06:59+08:00",
+  "result_special_zodiac": "鼠",
+  "result_special_number": 19,
+  "evaluation": {
+    "version": "v001",
+    "main_zodiac_covered": false,
+    "main_rank": null,
+    "defense_zodiac_covered": false,
+    "defense_rank": null,
+    "actual_position": "主防九肖外，原其余三肖第1位",
+    "specific_special_number_explicitly_listed": true,
+    "specific_special_number_prioritized": false,
+    "specific_special_number_targeted": false,
+    "specific_special_number_listing_scope": "E016红波宽列19，E018与E019号码栏亦含19。原鼠段重点比较07，19未优先或锁号。E021的19仅作上期首号降权。",
+    "pre_draw_version_proven": true,
+    "pre_draw_verification_file": "开奖前版本核验.json",
+    "certified_pre_draw_performance_included": false,
+    "reason": "GitHub服务端独立证明暂定版早于开奖。原图文件0/6，暂定版单列，完整最终版认证样本未增加。"
+  }
 }

@@ -1,10 +1,10 @@
 {
   "source_page": "https://macaujc.com/",
-  "source": "https://history.macaumarksix.com/history/macaujc2/expect/2027001",
-  "fetched_at": "2027-01-01T21:59:07+08:00",
-  "source_file": "数据/来源/2027-ced92eae1303.json",
-  "source_sha256": "ced92eae1303eb4d3a505278d499bdc5bbfd4f0ca3d46e45334ab4615544d032",
-  "validation_note": "逐期核验记录。本次来源与生肖核验范围为2027001当期七码。",
+  "source": "https://history.macaumarksix.com/history/macaujc2/expect/2027002",
+  "fetched_at": "2027-01-02T22:04:16+08:00",
+  "source_file": "数据/来源/2027-1a87e14ab8fd.json",
+  "source_sha256": "1a87e14ab8fd3c2bd34027bca78602bc15dd354585774ac4066dba7431c3bf29",
+  "validation_note": "逐期核验记录。每期的来源及号码生肖核验范围见对应期档案。",
   "records": [
     {
       "year": 2027,
@@ -41,6 +41,45 @@
       "first_number": 19,
       "first_zodiac": "鼠",
       "special_zodiac": "鼠"
+    },
+    {
+      "year": 2027,
+      "period": 2,
+      "lottery": "新澳门六合彩",
+      "draw_time": "2027-01-02T21:32:32+08:00",
+      "numbers": [
+        8,
+        47,
+        41,
+        14,
+        38,
+        6,
+        19
+      ],
+      "zodiacs": [
+        "猪",
+        "猴",
+        "虎",
+        "蛇",
+        "蛇",
+        "牛",
+        "鼠"
+      ],
+      "regular_numbers": [
+        8,
+        47,
+        41,
+        14,
+        38,
+        6
+      ],
+      "special_number": 19,
+      "first_number": 8,
+      "first_zodiac": "猪",
+      "special_zodiac": "鼠"
     }
+  ],
+  "inherited_source_files": [
+    "数据/来源/2027-ced92eae1303.json"
   ]
 }
